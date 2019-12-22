@@ -5,7 +5,7 @@
 * `front()`: O(1)
 * `back()`: O(1)
 
-Implementation option: Prev-Evaluation, ...(To be implemented)
+Implementation option: Prev-Evaluation, Realtime
 
 ```java
 PDeque<Integer> que = PCollections.emptyDeque(); // []
