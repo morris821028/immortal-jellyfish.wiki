@@ -1,5 +1,6 @@
-* [Home](https://github.com/morris821028/PersistentDataStructure/wiki)
+* [Home](https://github.com/morris821028/immortal-jellyfish/wiki)
 * Collection
-  * [Stack](https://github.com/morris821028/PersistentDataStructure/wiki/Stack)
-  * [Queue](https://github.com/morris821028/PersistentDataStructure/wiki/Queue)
-  * [Deque](https://github.com/morris821028/PersistentDataStructure/wiki/Deque)
+  * [Stack](https://github.com/morris821028/immortal-jellyfish/wiki/Stack)
+  * [Queue](https://github.com/morris821028/immortal-jellyfish/wiki/Queue)
+  * [Deque](https://github.com/morris821028/immortal-jellyfish/wiki/Deque)
+  * [List](https://github.com/morris821028/immortal-jellyfish/wiki/List)
