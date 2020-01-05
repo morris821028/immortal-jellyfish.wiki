@@ -24,7 +24,7 @@ Assertions.assertEquals("{size=9, [1, 1, 2, 3, 5, 8, 13, 21, 34]}", a.toString()
 
 * `pushBack(value)`: O(log n) - amortized O(1)  
   The worst case is O(log n), but push n elements is O(n)
-* `popBack()`: O(log n) - amortized O(1)
+* `popBack()`: O(log n) - amortized O(1)  
   The worst case is O(log n), but pop n elements is O(n)
 * `set(index, value)`: strict O(log n)
 * `get(index)`: strict O(log n)
