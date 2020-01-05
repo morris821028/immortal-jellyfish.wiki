@@ -5,7 +5,7 @@
 * `set(index, value)`: O(log n)
 * `get(index)`: O(log n)
 
-Implementation option: Balanced Tree
+Implementation option: Balanced Tree(Default), Braun Tree
 
 ```java
 PList<Integer> a = PCollections.emptyList();
@@ -19,3 +19,19 @@ Assertions.assertEquals("{size=10, [1, 1, 2, 3, 5, 8, 13, 21, 34, 55]}", a.toStr
 a = a.popBack();
 Assertions.assertEquals("{size=9, [1, 1, 2, 3, 5, 8, 13, 21, 34]}", a.toString());
 ```
+
+### Balanced Tree ###
+
+* `pushBack(value)`: O(log n) - amortized O(1)  
+  The worst case is O(log n), but push n elements is O(n)
+* `popBack()`: O(log n) - amortized O(1)
+  The worst case is O(log n), but pop n elements is O(n)
+* `set(index, value)`: strict O(log n)
+* `get(index)`: strict O(log n)
+
+### Braun Tree ###
+
+* `pushBack(value)`: strict O(log n)
+* `popBack()`: strict O(log n)
+* `set(index, value)`: strict O(log n)
+* `get(index)`: strict O(log n)
